@@ -385,7 +385,7 @@ Provide immediate 3-5 bullet point summary:
 - Explain justification for pricing variance
 
 **Economic Context:**
-- Current year data only (use the date established in Phase 0)
+- Current year data only (use the date established in "First Step: Establish Current Date")
 - Cite authoritative sources (government, news, industry reports)
 - Quantify impact where possible ($X billion, X jobs, etc.)
 
